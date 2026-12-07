@@ -1,0 +1,11 @@
+Package: hangul-ime
+Version: @VERSION@
+Architecture: arm64
+Maintainer: terebyte <403768+terebyte@users.noreply.github.com>
+Depends: libc6, python3, python3-pil, fonts-noto-cjk
+Section: utils
+Priority: optional
+Description: Korean (Hangul) input method for CardputerZero
+ Type Korean with the 2-set (Dubeolsik) layout in APPLaunch apps such as
+ ZClaw. Open the "한글 입력" app once to turn it on and choose the
+ Korean/English toggle key (Ctrl+Space or Shift+Space).

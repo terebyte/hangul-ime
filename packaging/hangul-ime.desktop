@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Hangul
+Comment=Korean (Hangul) input method settings
+Exec=/usr/bin/python3 /usr/share/APPLaunch/apps/hangul-ime/app.py
+Icon=share/images/hangul-ime.png
+Terminal=false
+Categories=Settings;
